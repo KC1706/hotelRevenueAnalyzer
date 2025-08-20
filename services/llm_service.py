@@ -58,7 +58,12 @@ def generate_text(
                 logger.warning(f"Gemini call failed (attempt {idx+1}): {e}")
                 continue
         logger.error(f"Gemini generation error after retries: {last_err}")
-        raise last_err or RuntimeError("Unknown Gemini error")
+        # Fallback: try OpenAI transparently if key exists
+        if os.getenv("OPENAI_API_KEY"):
+            logger.info("Falling back to OpenAI provider after Gemini 429/errors")
+            # Re-enter the OpenAI path below
+        else:
+            raise last_err or RuntimeError("Unknown Gemini error")
 
     # Fallback to OpenAI
     try:

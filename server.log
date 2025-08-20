@@ -1,5 +1,12 @@
-2025-08-20 16:20:10,680 - __main__ - INFO - Starting Flask application
+2025-08-20 16:29:15,714 - __main__ - INFO - Starting Flask application
  * Serving Flask app 'app'
  * Debug mode: on
-Address already in use
-Port 5010 is in use by another program. Either identify and stop that program, or start the server with a different port.
+2025-08-20 16:29:15,722 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5011
+ * Running on http://10.145.116.221:5011
+2025-08-20 16:29:15,722 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 16:29:15,726 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 16:29:15,870 - __main__ - INFO - Starting Flask application
+2025-08-20 16:29:15,873 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 16:29:15,878 - werkzeug - INFO -  * Debugger PIN: 119-950-073

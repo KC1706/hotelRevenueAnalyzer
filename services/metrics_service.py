@@ -37,6 +37,8 @@ def transform_metrics_data(data: List[Dict]) -> str:
         if item.get("data") and isinstance(item["data"], list) and len(item["data"]) > 0:
             months.update(item["data"][0].keys())
     months = sorted(months, reverse=True)
+    # Limit to last 6 months to control prompt size
+    months = months[:6]
 
     csv_lines = ["Metric,MoM (%)" + ("," + ",".join(months) if months else "")]
 
@@ -102,7 +104,15 @@ def fetch_pickup_report(params: Dict[str, str]) -> Tuple[str, List[Dict]]:
         response.raise_for_status()
 
         pickup_data = response.json()
-        pickup_data = pickup_data[: int(len(pickup_data) * 0.7)]
+        # Reduce payload size using env overrides
+        import os
+        try:
+            ratio = float(os.getenv("PICKUP_RATIO", "0.3"))
+            max_rows = int(os.getenv("PICKUP_MAX_ROWS", "120"))
+        except Exception:
+            ratio, max_rows = 0.3, 120
+        trimmed = pickup_data[: max(1, int(len(pickup_data) * ratio))]
+        pickup_data = trimmed[:max_rows]
 
         if not pickup_data:
             return "No pickup data available", []
