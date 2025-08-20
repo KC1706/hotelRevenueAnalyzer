@@ -1,0 +1,510 @@
+2025-08-20 15:37:04,601 - __main__ - INFO - Starting Flask application
+2025-08-20 15:40:40,584 - __main__ - INFO - Starting Flask application
+2025-08-20 15:51:09,818 - __main__ - INFO - Starting Flask application
+2025-08-20 15:53:38,847 - __main__ - INFO - Starting Flask application
+2025-08-20 15:53:38,859 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5010
+ * Running on http://10.145.116.221:5010
+2025-08-20 15:53:38,859 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 15:53:38,895 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 15:53:39,042 - __main__ - INFO - Starting Flask application
+2025-08-20 15:53:39,044 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 15:53:39,054 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 16:04:53,624 - __main__ - INFO - Starting Flask application
+2025-08-20 16:15:24,335 - __main__ - INFO - Starting Flask application
+2025-08-20 16:15:52,043 - __main__ - INFO - Starting Flask application
+2025-08-20 16:16:26,651 - __main__ - INFO - Starting Flask application
+2025-08-20 16:16:40,629 - __main__ - INFO - Starting Flask application
+2025-08-20 16:16:40,639 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.145.116.221:5001
+2025-08-20 16:16:40,639 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 16:16:40,646 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 16:16:40,788 - __main__ - INFO - Starting Flask application
+2025-08-20 16:16:40,791 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 16:16:40,798 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 16:16:50,968 - werkzeug - INFO - 10.145.116.221 - - [20/Aug/2025 16:16:50] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-20 16:16:51,368 - werkzeug - INFO - 10.145.116.221 - - [20/Aug/2025 16:16:51] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-20 16:16:51,468 - werkzeug - INFO - 10.145.116.221 - - [20/Aug/2025 16:16:51] "[33mGET /.git/HEAD HTTP/1.1[0m" 404 -
+2025-08-20 16:16:51,469 - werkzeug - INFO - 10.145.116.221 - - [20/Aug/2025 16:16:51] "[33mGET /.well-known/security.txt HTTP/1.1[0m" 404 -
+2025-08-20 16:16:51,470 - werkzeug - INFO - 10.145.116.221 - - [20/Aug/2025 16:16:51] "[33mGET /.git/config HTTP/1.1[0m" 404 -
+2025-08-20 16:16:51,472 - werkzeug - INFO - 10.145.116.221 - - [20/Aug/2025 16:16:51] "[33mGET /security.txt HTTP/1.1[0m" 404 -
+2025-08-20 16:17:37,715 - __main__ - INFO - Starting Flask application
+2025-08-20 16:17:37,725 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.145.116.221:5001
+2025-08-20 16:17:37,725 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 16:17:37,729 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 16:17:37,868 - __main__ - INFO - Starting Flask application
+2025-08-20 16:17:37,870 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 16:17:37,876 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 16:18:08,668 - controllers.analytics_controller - INFO - Received analysis request
+2025-08-20 16:18:08,668 - controllers.analytics_controller - INFO - Fetching metrics data with params: {'channel': 'All', 'property': 'All', 'city': 'All'}
+2025-08-20 16:18:08,668 - services.metrics_service - INFO - Fetching data from http://13.203.126.248/api/v1/dashboard/metrics with params: {'channel': 'All', 'property': 'All', 'city': 'All'}
+2025-08-20 16:18:09,046 - services.metrics_service - INFO - Successfully fetched data for metrics
+2025-08-20 16:18:09,046 - controllers.analytics_controller - INFO - Successfully fetched all metrics data
+2025-08-20 16:18:09,047 - controllers.analytics_controller - INFO - Sending data to GPT for analysis
+2025-08-20 16:18:13,454 - services.llm_service - ERROR - Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 46
+}
+]
+Traceback (most recent call last):
+  File "/Users/apple/Desktop/hotelRevenueAnalyzer/services/llm_service.py", line 36, in generate_text
+    resp = gmodel.generate_content(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 827, in generate_content
+    response = rpc(
+               ^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/google/api_core/grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 46
+}
+]
+2025-08-20 16:18:13,461 - services.ai_service - ERROR - Error in GPT analysis: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 46
+}
+]
+2025-08-20 16:18:13,461 - controllers.analytics_controller - INFO - Analysis completed successfully
+2025-08-20 16:18:13,462 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 16:18:13] "POST /analyze HTTP/1.1" 200 -
+2025-08-20 16:19:23,659 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/llm_service.py', reloading
+2025-08-20 16:19:26,171 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 16:19:26,479 - __main__ - INFO - Starting Flask application
+2025-08-20 16:19:26,483 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 16:19:26,489 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 16:19:37,612 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/ai_service.py', reloading
+2025-08-20 16:19:38,615 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 16:19:38,992 - __main__ - INFO - Starting Flask application
+2025-08-20 16:19:38,996 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 16:19:39,005 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 16:19:49,930 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/recommendation_service.py', reloading
+2025-08-20 16:19:50,103 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 16:19:50,311 - __main__ - INFO - Starting Flask application
+2025-08-20 16:19:50,315 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 16:19:50,321 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 16:20:10,680 - __main__ - INFO - Starting Flask application
+2025-08-20 16:21:30,588 - __main__ - INFO - Starting Flask application
+2025-08-20 16:21:30,598 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.145.116.221:5001
+2025-08-20 16:21:30,598 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 16:21:30,604 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 16:21:30,758 - __main__ - INFO - Starting Flask application
+2025-08-20 16:21:30,760 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 16:21:30,766 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 16:22:11,572 - controllers.analytics_controller - INFO - Received analysis request
+2025-08-20 16:22:11,572 - controllers.analytics_controller - INFO - Fetching metrics data with params: {'channel': 'All', 'property': 'All', 'city': 'All'}
+2025-08-20 16:22:11,572 - services.metrics_service - INFO - Fetching data from http://13.203.126.248/api/v1/dashboard/metrics with params: {'channel': 'All', 'property': 'All', 'city': 'All'}
+2025-08-20 16:22:11,944 - services.metrics_service - INFO - Successfully fetched data for metrics
+2025-08-20 16:22:11,945 - controllers.analytics_controller - INFO - Successfully fetched all metrics data
+2025-08-20 16:22:11,945 - controllers.analytics_controller - INFO - Sending data to GPT for analysis
+2025-08-20 16:22:16,987 - services.llm_service - WARNING - Gemini call failed (attempt 1): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 43
+}
+]
+2025-08-20 16:22:20,380 - services.llm_service - WARNING - Gemini call failed (attempt 2): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 39
+}
+]
+2025-08-20 16:22:26,792 - services.llm_service - WARNING - Gemini call failed (attempt 3): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 33
+}
+]
+2025-08-20 16:22:39,180 - services.llm_service - WARNING - Gemini call failed (attempt 4): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2025-08-20 16:22:39,180 - services.llm_service - ERROR - Gemini generation error after retries: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2025-08-20 16:22:39,181 - services.ai_service - ERROR - Error in GPT analysis: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2025-08-20 16:22:39,181 - controllers.analytics_controller - INFO - Analysis completed successfully
+2025-08-20 16:22:39,182 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 16:22:39] "POST /analyze HTTP/1.1" 200 -
