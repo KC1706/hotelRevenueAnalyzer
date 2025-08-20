@@ -842,3 +842,122 @@ violations {
 2025-08-20 16:39:04,653 - controllers.campaign_controller - ERROR - Error generating CSV: No campaign data available for analysis
 2025-08-20 16:39:04,654 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 16:39:04] "[35m[1mPOST /analyze/audit HTTP/1.1[0m" 500 -
 2025-08-20 16:39:11,064 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 16:39:11] "POST /analyze/audit HTTP/1.1" 200 -
+2025-08-20 17:37:45,808 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/recommendation_service.py', reloading
+2025-08-20 17:37:46,325 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 17:37:46,615 - __main__ - INFO - Starting Flask application
+2025-08-20 17:37:46,619 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 17:37:46,625 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 17:39:45,638 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/tests/test_recommendations.py', reloading
+2025-08-20 17:39:45,639 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/tests/test_recommendations.py', reloading
+2025-08-20 17:39:46,036 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/tests/test_recommendations.py', reloading
+2025-08-20 17:39:46,239 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/tests/test_recommendations.py', reloading
+2025-08-20 17:39:46,492 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 17:39:46,758 - __main__ - INFO - Starting Flask application
+2025-08-20 17:39:46,762 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 17:39:46,768 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 17:48:36,047 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 17:48:36] "POST /analyze/recommendations HTTP/1.1" 200 -
+2025-08-20 17:50:58,518 - controllers.campaign_controller - ERROR - Error generating CSV: No campaign data available for analysis
+2025-08-20 17:50:58,520 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 17:50:58] "[35m[1mPOST /analyze/audit HTTP/1.1[0m" 500 -
+2025-08-20 17:51:11,353 - controllers.campaign_controller - ERROR - Error generating CSV: No campaign data available for analysis
+2025-08-20 17:51:11,355 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 17:51:11] "[35m[1mPOST /analyze/audit HTTP/1.1[0m" 500 -
+2025-08-20 17:54:52,601 - controllers.analytics_controller - INFO - Received analysis request
+2025-08-20 17:54:52,603 - controllers.analytics_controller - INFO - Fetching metrics data with params: {'channel': 'All', 'property': 'All', 'city': 'All'}
+2025-08-20 17:54:52,603 - services.metrics_service - INFO - Fetching data from http://13.203.126.248/api/v1/dashboard/metrics with params: {'channel': 'All', 'property': 'All', 'city': 'All'}
+2025-08-20 17:54:52,989 - services.metrics_service - INFO - Successfully fetched data for metrics
+2025-08-20 17:54:52,989 - controllers.analytics_controller - INFO - Successfully fetched all metrics data
+2025-08-20 17:54:52,990 - controllers.analytics_controller - INFO - Sending data to GPT for analysis
+2025-08-20 17:54:57,104 - controllers.analytics_controller - INFO - Analysis completed successfully
+2025-08-20 17:54:57,104 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 17:54:57] "POST /analyze HTTP/1.1" 200 -
+2025-08-20 17:55:14,406 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/recommendation_service.py', reloading
+2025-08-20 17:55:16,799 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 17:55:17,120 - __main__ - INFO - Starting Flask application
+2025-08-20 17:55:17,125 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 17:55:17,136 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 17:55:39,628 - controllers.analytics_controller - INFO - Received analysis request
+2025-08-20 17:55:39,629 - controllers.analytics_controller - INFO - Fetching metrics data with params: {'channel': 'Direct', 'property': 'Hotel Alpha', 'city': 'Mumbai'}
+2025-08-20 17:55:39,629 - services.metrics_service - INFO - Fetching data from http://13.203.126.248/api/v1/dashboard/metrics with params: {'channel': 'Direct', 'property': 'Hotel Alpha', 'city': 'Mumbai'}
+2025-08-20 17:55:39,997 - services.metrics_service - INFO - Successfully fetched data for metrics
+2025-08-20 17:55:39,998 - controllers.analytics_controller - INFO - Successfully fetched all metrics data
+2025-08-20 17:55:39,998 - controllers.analytics_controller - INFO - Sending data to GPT for analysis
+2025-08-20 17:55:45,448 - controllers.analytics_controller - INFO - Analysis completed successfully
+2025-08-20 17:55:45,450 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 17:55:45] "POST /analyze HTTP/1.1" 200 -
+2025-08-20 17:57:16,947 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 17:57:16] "POST /analyze/recommendations HTTP/1.1" 200 -
+2025-08-20 17:58:03,722 - controllers.analytics_controller - INFO - Received analysis request
+2025-08-20 17:58:03,722 - controllers.analytics_controller - INFO - Fetching metrics data with params: {'channel': 'All', 'property': 'Resort Beta', 'city': 'Goa'}
+2025-08-20 17:58:03,722 - services.metrics_service - INFO - Fetching data from http://13.203.126.248/api/v1/dashboard/metrics with params: {'channel': 'All', 'property': 'Resort Beta', 'city': 'Goa'}
+2025-08-20 17:58:04,054 - services.metrics_service - INFO - Successfully fetched data for metrics
+2025-08-20 17:58:04,055 - controllers.analytics_controller - INFO - Successfully fetched all metrics data
+2025-08-20 17:58:04,055 - controllers.analytics_controller - INFO - Sending data to GPT for analysis
+2025-08-20 17:58:09,437 - controllers.analytics_controller - INFO - Analysis completed successfully
+2025-08-20 17:58:09,439 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 17:58:09] "POST /analyze HTTP/1.1" 200 -
+2025-08-20 18:02:40,585 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/metrics_service.py', reloading
+2025-08-20 18:02:43,635 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 18:02:43,942 - __main__ - INFO - Starting Flask application
+2025-08-20 18:02:43,946 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 18:02:43,952 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 18:05:02,522 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 18:05:02] "POST /analyze/recommendations HTTP/1.1" 200 -
+2025-08-20 18:05:55,238 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 18:05:55] "POST /analyze/recommendations HTTP/1.1" 200 -
+2025-08-20 18:07:57,891 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/recommendation_service.py', reloading
+2025-08-20 18:08:00,556 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 18:08:00,853 - __main__ - INFO - Starting Flask application
+2025-08-20 18:08:00,857 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 18:08:00,864 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 18:09:44,575 - services.recommendation_service - INFO - Pickup CSV sample:
+stay_date,day_of_week,occupancy_as_of_today,rooms_sold_as_of_today,adr_as_of_today,net_revenue_as_of_today,pickup_1_day_rooms,pickup_1_day_adr,pickup_1_day_revenue,pickup_2_days_rooms,pickup_2_days_adr,pickup_2_days_revenue,pickup_7_days_rooms,pickup_7_days_adr,pickup_7_days_revenue,pickup_14_days_rooms,pickup_14_days_adr,pickup_14_days_revenue
+2025-08-20,Wednesday,0%,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0
+2025-08-21,Thursday,0%,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0
+2025-08-22,Friday,0%,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0
+2025-08-23,Saturday,0%,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0
+2025-08-24,Sunday,0%,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0,0,0,0.0
+2025-08-20 18:09:48,813 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 18:09:48] "POST /analyze/recommendations HTTP/1.1" 200 -
+2025-08-20 18:18:52,220 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/metrics_service.py', reloading
+2025-08-20 18:18:54,774 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 18:20:07,560 - __main__ - INFO - Starting Flask application
+2025-08-20 18:20:07,572 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.145.116.221:5001
+2025-08-20 18:20:07,572 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 18:20:07,579 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 18:20:07,798 - __main__ - INFO - Starting Flask application
+2025-08-20 18:20:07,800 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 18:20:07,807 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 18:20:24,525 - services.metrics_service - ERROR - Unexpected error in fetch_pickup_report: Invalid format specifier ' All, 'property': All, 'city': All, 'start_date': 2025-07-21, 'end_date': 2025-11-18' for object of type 'str'
+2025-08-20 18:20:24,525 - services.recommendation_service - INFO - Pickup CSV sample:
+Unexpected error: Invalid format specifier ' All, 'property': All, 'city': All, 'start_date': 2025-07-21, 'end_date': 2025-11-18' for object of type 'str'
+2025-08-20 18:20:28,989 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 18:20:28] "POST /analyze/recommendations HTTP/1.1" 200 -
+2025-08-20 18:21:17,114 - services.metrics_service - ERROR - Unexpected error in fetch_pickup_report: Invalid format specifier ' Direct, 'property': <Exact Property Name>, 'city': <Exact City>, 'start_date': 2025-07-21, 'end_date': 2025-11-18' for object of type 'str'
+2025-08-20 18:21:17,115 - services.recommendation_service - INFO - Pickup CSV sample:
+Unexpected error: Invalid format specifier ' Direct, 'property': <Exact Property Name>, 'city': <Exact City>, 'start_date': 2025-07-21, 'end_date': 2025-11-18' for object of type 'str'
+2025-08-20 18:21:20,252 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 18:21:20] "POST /analyze/recommendations HTTP/1.1" 200 -
+2025-08-20 18:24:53,646 - werkzeug - INFO -  * Detected change in '/Users/apple/Desktop/hotelRevenueAnalyzer/services/metrics_service.py', reloading
+2025-08-20 18:24:56,334 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 18:24:56,689 - __main__ - INFO - Starting Flask application
+2025-08-20 18:24:56,693 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 18:24:56,699 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 18:25:32,454 - __main__ - INFO - Starting Flask application
+2025-08-20 18:25:32,464 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.145.116.221:5001
+2025-08-20 18:25:32,465 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 18:25:32,471 - werkzeug - INFO -  * Restarting with watchdog (fsevents)
+2025-08-20 18:25:32,700 - __main__ - INFO - Starting Flask application
+2025-08-20 18:25:32,702 - werkzeug - WARNING -  * Debugger is active!
+2025-08-20 18:25:32,710 - werkzeug - INFO -  * Debugger PIN: 119-950-073
+2025-08-20 18:25:44,246 - services.metrics_service - INFO - Pickup request -> url=http://13.203.126.248/api/v1/dashboard/metrics/pick-up-report params={'channel': 'All', 'property': 'All', 'city': 'All', 'start_date': '2025-07-21', 'end_date': '2025-11-18'}
+2025-08-20 18:25:44,843 - services.metrics_service - INFO - Pickup JSON preview: [{'pickup_14_days_rooms': 0, 'pickup_2_days_adr': 0, 'day_of_week': 'Wednesday', 'pickup_7_days_rooms': 0, 'stay_date': '2025-08-20', 'occupancy_as_of_today': '0%', 'pickup_7_days_revenue': 0.0, 'pickup_1_day_adr': 0, 'adr_as_of_today': 0, 'pickup_1_day_rooms': 0, 'net_revenue_as_of_today': 0.0, 'pickup_7_days_adr': 0, 'rooms_sold_as_of_today': 0, 'pickup_2_days_rooms': 0, 'pickup_1_day_revenue': 0.0, 'pickup_14_days_revenue': 0.0, 'pickup_14_days_adr': 0, 'pickup_2_days_revenue': 0.0}, {'pickup_14_days_rooms': 0, 'pickup_2_days_adr': 0, 'stay_date': '2025-08-21', 'pickup_7_days_rooms': 0, 'day_of_week': 'Thursday', 'occupancy_as_of_today': '0%', 'pickup_7_days_revenue': 0.0, 'pickup_1_day_adr': 0, 'adr_as_of_today': 0, 'pickup_1_day_rooms': 0, 'net_revenue_as_of_today': 0.0, 'pickup_7_days_adr': 0, 'rooms_sold_as_of_today': 0, 'pickup_2_days_rooms': 0, 'pickup_1_day_revenue': 0.0, 'pickup_14_days_revenue': 0.0, 'pickup_14_days_adr': 0, 'pickup_2_days_revenue': 0.0}]
+2025-08-20 18:25:44,844 - services.metrics_service - WARNING - Pickup data appears to be all zeros; retrying without 'channel' and 'property'
+2025-08-20 18:25:44,844 - services.metrics_service - INFO - Pickup request -> url=http://13.203.126.248/api/v1/dashboard/metrics/pick-up-report params={'channel': None, 'property': None, 'city': 'All', 'start_date': '2025-07-21', 'end_date': '2025-11-18'}
+2025-08-20 18:25:45,230 - services.metrics_service - INFO - Pickup JSON preview: [{'pickup_14_days_rooms': 0, 'pickup_2_days_adr': 0, 'day_of_week': 'Wednesday', 'pickup_7_days_rooms': 0, 'stay_date': '2025-08-20', 'occupancy_as_of_today': '0%', 'pickup_7_days_revenue': 0.0, 'pickup_1_day_adr': 0, 'adr_as_of_today': 0, 'pickup_1_day_rooms': 0, 'net_revenue_as_of_today': 0.0, 'pickup_7_days_adr': 0, 'rooms_sold_as_of_today': 0, 'pickup_2_days_rooms': 0, 'pickup_1_day_revenue': 0.0, 'pickup_14_days_revenue': 0.0, 'pickup_14_days_adr': 0, 'pickup_2_days_revenue': 0.0}, {'pickup_14_days_rooms': 0, 'pickup_2_days_adr': 0, 'stay_date': '2025-08-21', 'pickup_7_days_rooms': 0, 'day_of_week': 'Thursday', 'occupancy_as_of_today': '0%', 'pickup_7_days_revenue': 0.0, 'pickup_1_day_adr': 0, 'adr_as_of_today': 0, 'pickup_1_day_rooms': 0, 'net_revenue_as_of_today': 0.0, 'pickup_7_days_adr': 0, 'rooms_sold_as_of_today': 0, 'pickup_2_days_rooms': 0, 'pickup_1_day_revenue': 0.0, 'pickup_14_days_revenue': 0.0, 'pickup_14_days_adr': 0, 'pickup_2_days_revenue': 0.0}]
+2025-08-20 18:25:45,230 - services.metrics_service - WARNING - Pickup still zeros; retrying without 'city' as well
+2025-08-20 18:25:45,230 - services.metrics_service - INFO - Pickup request -> url=http://13.203.126.248/api/v1/dashboard/metrics/pick-up-report params={'channel': None, 'property': None, 'city': None, 'start_date': '2025-07-21', 'end_date': '2025-11-18'}
+2025-08-20 18:25:46,081 - services.metrics_service - INFO - Pickup JSON preview: [{'pickup_2_days_adr': 0, 'pickup_7_days_adr': 140, 'adr_as_of_today': 1483, 'pickup_14_days_adr': 295, 'occupancy_as_of_today': '13%', 'day_of_week': 'Wednesday', 'pickup_14_days_revenue': 104255.83, 'stay_date': '2025-08-20', 'pickup_7_days_rooms': 37, 'pickup_1_day_adr': 0, 'net_revenue_as_of_today': 195756.05, 'pickup_1_day_rooms': 0, 'pickup_14_days_rooms': 55, 'pickup_2_days_rooms': 0, 'pickup_7_days_revenue': 68137.31, 'pickup_1_day_revenue': 0.0, 'rooms_sold_as_of_today': 132, 'pickup_2_days_revenue': 0.0}, {'pickup_2_days_adr': 0, 'stay_date': '2025-08-21', 'occupancy_as_of_today': '13%', 'pickup_14_days_adr': -5, 'pickup_14_days_rooms': 40, 'day_of_week': 'Thursday', 'pickup_7_days_adr': 37, 'pickup_14_days_revenue': 66848.85, 'pickup_7_days_revenue': 50861.71, 'pickup_1_day_adr': 0, 'pickup_1_day_rooms': 0, 'pickup_7_days_rooms': 28, 'pickup_2_days_rooms': 0, 'rooms_sold_as_of_today': 129, 'net_revenue_as_of_today': 231024.0, 'pickup_1_day_revenue': 0.0, 'adr_as_of_today': 1681, 'pickup_2_days_revenue': 0.0}]
+2025-08-20 18:25:46,082 - services.recommendation_service - INFO - Pickup CSV sample:
+stay_date,day_of_week,occupancy_as_of_today,rooms_sold_as_of_today,adr_as_of_today,net_revenue_as_of_today,pickup_1_day_rooms,pickup_1_day_adr,pickup_1_day_revenue,pickup_2_days_rooms,pickup_2_days_adr,pickup_2_days_revenue,pickup_7_days_rooms,pickup_7_days_adr,pickup_7_days_revenue,pickup_14_days_rooms,pickup_14_days_adr,pickup_14_days_revenue
+2025-08-20,Wednesday,13%,132,1483,195756.05,0,0,0.0,0,0,0.0,37,140,68137.31,55,295,104255.83
+2025-08-21,Thursday,13%,129,1681,231024.0,0,0,0.0,0,0,0.0,28,37,50861.71,40,-5,66848.85
+2025-08-22,Friday,12%,124,1745,216334.5,0,0,0.0,0,0,0.0,17,9,30581.38,29,-35,47202.69
+2025-08-23,Saturday,13%,135,1578,212998.73,0,0,0.0,0,0,0.0,20,33,35364.51,30,16,48965.94
+2025-08-24,Sunday,9%,88,1477,129965.79,0,0,0.0,0,0,0.0,16,1,23715.03,22,-30,30515.97
+2025-08-20 18:25:49,753 - werkzeug - INFO - 127.0.0.1 - - [20/Aug/2025 18:25:49] "POST /analyze/recommendations HTTP/1.1" 200 -
